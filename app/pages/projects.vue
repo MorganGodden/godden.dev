@@ -86,17 +86,28 @@ defineOgImage('Portfolio', { title, description })
             </span>
           </template>
           <template #footer>
-            <ULink
-              :to="project.url"
-              target="_blank"
-              class="text-sm text-primary flex items-center"
-            >
-              View Project
-              <UIcon
-                name="i-lucide-arrow-right"
-                class="size-4 text-primary transition-all opacity-0 group-hover:translate-x-1 group-hover:opacity-100"
-              />
-            </ULink>
+            <div class="flex flex-wrap items-center gap-x-4 gap-y-1">
+              <ULink
+                v-if="project.url"
+                :to="project.url"
+                target="_blank"
+                class="text-sm text-primary flex items-center"
+              >
+                View Project
+                <UIcon
+                  name="i-lucide-arrow-right"
+                  class="size-4 text-primary transition-all opacity-0 group-hover:translate-x-1 group-hover:opacity-100"
+                />
+              </ULink>
+              <ULink
+                v-for="link in project.links"
+                :key="link.to"
+                :to="link.to"
+                class="relative z-10 text-sm text-muted hover:text-default"
+              >
+                {{ link.label }}
+              </ULink>
+            </div>
           </template>
           <div
             v-if="project.image"

@@ -60,9 +60,10 @@ export default defineContentConfig({
         image: z.string().editor({ input: 'media' }).optional(),
         imageDark: z.string().editor({ input: 'media' }).optional(),
         imageAnchor: z.enum(projectImageAnchors).optional(),
-        url: z.string().nonempty(),
+        url: z.string().nonempty().optional(),
         tags: z.array(z.string()),
-        year: z.number()
+        year: z.number(),
+        links: z.array(z.object({ label: z.string(), to: z.string() })).optional()
       })
     }),
     pages: defineCollection({
@@ -71,6 +72,10 @@ export default defineContentConfig({
       schema: z.object({
         links: z.array(createButtonSchema())
       })
+    }),
+    moncs: defineCollection({
+      type: 'page',
+      source: 'moncs/*.md'
     }),
     about: defineCollection({
       type: 'page',
