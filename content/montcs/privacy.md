@@ -1,9 +1,9 @@
 ---
-title: MonCS privacy policy
-description: How MonCS handles your TikTok account data. Effective 14 December 2026.
+title: MontCS privacy policy
+description: How MontCS handles your TikTok account data. Effective 14 December 2026.
 ---
 
-MonCS is a personal desktop tool that turns Counter-Strike 2 match recordings into highlight videos. It runs entirely on the computer of the person using it. It has no servers of its own, no user accounts and no analytics.
+MontCS is a personal desktop tool that turns Counter-Strike 2 match recordings into highlight videos. It runs entirely on the computer of the person using it. It has no servers of its own, no user accounts and no analytics.
 
 ## What it uses from TikTok
 

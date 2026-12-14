@@ -1,9 +1,9 @@
 ---
-title: MonCS terms of service
-description: The terms for using MonCS. Effective 14 December 2026.
+title: MontCS terms of service
+description: The terms for using MontCS. Effective 14 December 2026.
 ---
 
-MonCS is a personal desktop tool that turns Counter-Strike 2 match recordings into highlight videos and can send them to TikTok as drafts. By using it you agree to these terms.
+MontCS is a personal desktop tool that turns Counter-Strike 2 match recordings into highlight videos and can send them to TikTok as drafts. By using it you agree to these terms.
 
 ## Use
 
@@ -17,7 +17,7 @@ The tool is provided free of charge for personal, non-commercial use. It runs on
 
 ## TikTok connection
 
-Connecting TikTok lets the tool place videos in your TikTok inbox as drafts; it never posts publicly on its own. You can disconnect at any time, as described in the [privacy policy](/moncs/privacy).
+Connecting TikTok lets the tool place videos in your TikTok inbox as drafts; it never posts publicly on its own. You can disconnect at any time, as described in the [privacy policy](/montcs/privacy).
 
 ## No warranty
 
@@ -25,7 +25,7 @@ The tool is provided as is, without warranty of any kind. To the extent the law 
 
 ## Not affiliated
 
-MonCS is an independent project. It is not made, endorsed or sponsored by TikTok, ByteDance or Valve. Counter-Strike 2 is a trademark of Valve Corporation.
+MontCS is an independent project. It is not made, endorsed or sponsored by TikTok, ByteDance or Valve. Counter-Strike 2 is a trademark of Valve Corporation.
 
 ## Changes
 

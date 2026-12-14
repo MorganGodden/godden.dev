@@ -28,6 +28,11 @@ export default defineNuxtConfig({
     }
   },
 
+  // the project was briefly called MonCS, and its legal pages may already be linked from the TikTok app form
+  routeRules: {
+    '/moncs/**': { redirect: { to: '/montcs/**', statusCode: 301 } }
+  },
+
   compatibilityDate: '2024-11-01',
 
   nitro: {

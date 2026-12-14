@@ -1,7 +1,7 @@
 <script setup lang="ts">
 const route = useRoute()
 const { data: page } = await useAsyncData(route.path, () => {
-  return queryCollection('moncs').path(route.path).first()
+  return queryCollection('montcs').path(route.path).first()
 })
 if (!page.value) {
   throw createError({
