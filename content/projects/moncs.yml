@@ -1,0 +1,13 @@
+title: MonCS
+description:
+  A desktop app that turns Counter-Strike 2 matches into vertical highlight videos
+  cut to the beat of a song. It finds the best rounds in your demos, records them
+  with a free camera, edits them with transitions and sends the result to TikTok.
+icon: i-lucide-clapperboard
+tags: ["Desktop App", "Python", "Nuxt.js"]
+year: 2026
+links:
+  - label: Privacy policy
+    to: /moncs/privacy
+  - label: Terms of service
+    to: /moncs/terms
