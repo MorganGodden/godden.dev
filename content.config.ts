@@ -73,10 +73,6 @@ export default defineContentConfig({
         links: z.array(createButtonSchema())
       })
     }),
-    montcs: defineCollection({
-      type: 'page',
-      source: 'montcs/*.md'
-    }),
     about: defineCollection({
       type: 'page',
       source: 'about.yml',

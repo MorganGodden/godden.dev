@@ -8,6 +8,6 @@ tags: ["Desktop App", "Python", "Nuxt.js"]
 year: 2026
 links:
   - label: Privacy policy
-    to: /montcs/privacy
+    to: https://montcs.com/privacy
   - label: Terms of service
-    to: /montcs/terms
+    to: https://montcs.com/terms
