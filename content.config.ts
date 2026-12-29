@@ -60,10 +60,9 @@ export default defineContentConfig({
         image: z.string().editor({ input: 'media' }).optional(),
         imageDark: z.string().editor({ input: 'media' }).optional(),
         imageAnchor: z.enum(projectImageAnchors).optional(),
-        url: z.string().nonempty().optional(),
+        url: z.string().nonempty(),
         tags: z.array(z.string()),
-        year: z.number(),
-        links: z.array(z.object({ label: z.string(), to: z.string() })).optional()
+        year: z.number()
       })
     }),
     pages: defineCollection({
