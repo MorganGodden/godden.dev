@@ -1,4 +1,5 @@
-import { defineCollection, defineContentConfig, z } from '@nuxt/content'
+import { defineCollection, defineContentConfig, property } from '@nuxt/content'
+import { z } from 'zod'
 import { projectImageAnchors } from './app/utils/projectImage'
 
 const createBaseSchema = () =>
@@ -24,7 +25,7 @@ const createButtonSchema = () =>
 
 const createImageSchema = () =>
   z.object({
-    src: z.string().editor({ input: 'media' }),
+    src: property(z.string()).editor({ input: 'media' }),
     alt: z.string()
   })
 
@@ -43,7 +44,7 @@ export default defineContentConfig({
               company: z.object({
                 name: z.string(),
                 url: z.string(),
-                logo: z.string().editor({ input: 'icon' }).optional(),
+                logo: property(z.string()).editor({ input: 'icon' }).optional(),
                 color: z.string()
               })
             })
@@ -57,8 +58,8 @@ export default defineContentConfig({
       schema: z.object({
         title: z.string().nonempty(),
         description: z.string().nonempty(),
-        image: z.string().editor({ input: 'media' }).optional(),
-        imageDark: z.string().editor({ input: 'media' }).optional(),
+        image: property(z.string()).editor({ input: 'media' }).optional(),
+        imageDark: property(z.string()).editor({ input: 'media' }).optional(),
         imageAnchor: z.enum(projectImageAnchors).optional(),
         url: z.string().nonempty(),
         tags: z.array(z.string()),
