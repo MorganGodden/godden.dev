@@ -1,6 +1,6 @@
 title: MontCS
 description:
-  A desktop app that turns Counter-Strike 2 matches into vertical highlight videos
+  A desktop app that turns Counter-Strike 2 matches into highlight videos
   cut to the beat of a song. It finds the best rounds in your demos, records them
   with a free camera and edits them with transitions.
 icon: i-lucide-clapperboard
